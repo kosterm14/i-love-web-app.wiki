@@ -40,6 +40,7 @@ Hier kan je dan bijvoorbeeld dingen in doen die ik buiten de les geleerd heb in 
 - https://codepen.io/isladjan/pen/abdyPBw
 - https://www.firewatchgame.com/
 - https://codepen.io/electerious/pen/gLLozQ
+- https://codepen.io/samdbeckham/pen/OPXPNp
 
 ### Scroll animatie:
 - https://www.learnworlds.com/parallax-scrolling-effects/
