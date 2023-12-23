@@ -26,14 +26,16 @@ Hier kan je dan bijvoorbeeld dingen in doen die ik buiten de les geleerd heb in 
 - Boek animatie: Om de bladzijden te laten animeren zou ik zelf een boek moeten maken met CSS. Als ik een image zou gebruiken zou ik het niet kunnen animeren.
 
 ### Mogelijke oplossingen
-- Parallax:
+- Parallax: Veel onderzoek doen, inspiratie opdoen en tutorials kijken.
 - Scroll animatie: Ik ga verschillende varianten van de layout van mijn pagina schetsen in een morphological chart om zo te visualiseren welke het beste bij mijn visie van de website past.
-- Boek animatie:
+- Boek animatie: In plaats van een boek kan ik ook 
 
-## Figma ontwerp
+## Morphological chart - Layout
+Ik heb een morphological chart gemaakt 
 
 
-## Morphological chart - Scroll animatie
+## Figma ontwerpen
+Ik heb uiteindelijk 3 versies uitgewerkt
 
 ## Inspiratie - Ontwerpen
 ### Parallax:
