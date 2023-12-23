@@ -19,3 +19,10 @@ Hierna kom je op een ander soort content, misschien met een boek die openklapt w
 <img src= "https://github.com/kosterm14/i-love-web-app/assets/61830362/587236e8-9d54-4854-a5a3-882f99196d2b" width= 50%>
 
 Hier kan je dan bijvoorbeeld dingen in doen die ik buiten de les geleerd heb in verschillende hoofdstukken van het boek waar je doorheen kan bladeren.
+
+## Knelpunten
+### Parallax
+
+### Scroll animaties
+
+### Boek
