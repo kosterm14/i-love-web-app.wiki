@@ -38,7 +38,7 @@ Ik heb uiteindelijk 4 versies uit mijn morphological chart uitgewerkt
 
 ![image](https://github.com/kosterm14/i-love-web-app/assets/61830362/1f92ac7b-ba96-4e72-bc4f-c628a3ace073)
 
-Ik heb advies gevraagd van een klasgenoot (Ivar) en we kwamen samen uit op de 4e optie
+Ik heb advies gevraagd van een klasgenoot (Ivar) en we kwamen samen uit op de 4e optie dus ik ga waarschijnlijk die uitwerken in code
 
 ## Inspiratie - Ontwerpen
 ### Parallax:
