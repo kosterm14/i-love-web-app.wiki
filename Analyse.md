@@ -1,5 +1,5 @@
 ## Intro
-Ik probeer twee weken te werken aan alleen deze website zodat ik een heel goed product kan leveren. Het plan is om een website te maken waar ik trots op ben. Ik wil proberen dingen te onderzoeken en gebruiken die ik vooraf nog niet gebruikt heb zodat ik meer dingen in het vakgebied leer.
+Ik probeer twee weken te werken aan alleen deze website zodat ik een goed product kan leveren. Het plan is om een website te maken waar ik trots op ben. Ik wil proberen dingen te onderzoeken en gebruiken die ik vooraf nog niet gebruikt heb zodat ik meer dingen in het vakgebied leer.
 
 ## Doel van deze opdracht
 > Leren op de hoogte te blijven van internationale ontwikkelingen die van belang zijn voor een frontender.
