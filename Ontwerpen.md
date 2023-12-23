@@ -22,12 +22,12 @@ Hier kan je dan bijvoorbeeld dingen in doen die ik buiten de les geleerd heb in 
 
 ## Knelpunten
 - Parallax: Dit effect is best complex en ik heb geen idee waar ik überhaupt moet beginnen aangezien ik nog nooit iets ook maar dicht bij dit gedaan heb. Ook ga ik ergens assets moeten vinden voor de layers (of ik moet ze zelf maken).
-- Scroll animatie: Ik weet niet wat voor animatie ik wil en als je het idee niet kunt visualiseren kun je het ook niet maken.
+- Scroll animatie: Ik weet niet wat voor layout ik wil voor mijn main content. Als je het idee niet kunt visualiseren kun je het ook niet maken.
 - Boek animatie: Om de bladzijden te laten animeren zou ik zelf een boek moeten maken met CSS. Als ik een image zou gebruiken zou ik het niet kunnen animeren.
 
 ### Mogelijke oplossingen
 - Parallax:
-- Scroll animatie: Ik ga verschillende varianten van de animatie voor deze sectie van mijn pagina schetsen in een morphological chart om zo te visualiseren welke het beste bij mijn visie van de website past.
+- Scroll animatie: Ik ga verschillende varianten van de layout van mijn pagina schetsen in een morphological chart om zo te visualiseren welke het beste bij mijn visie van de website past.
 - Boek animatie:
 
 ## Figma ontwerp
