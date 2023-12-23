@@ -34,7 +34,9 @@ Hier kan je dan bijvoorbeeld dingen in doen die ik buiten de les geleerd heb in 
 Ik heb een morphological chart gemaakt van de vormgeving van de layout van mijn webpagina. Zo kan ik visualiseren welke layout het beste bij mijn visie van de website past.
 
 ## Figma ontwerpen
-Ik heb uiteindelijk 3 versies uit mijn morphological chart uitgewerkt
+Ik heb uiteindelijk 4 versies uit mijn morphological chart uitgewerkt
+
+![image](https://github.com/kosterm14/i-love-web-app/assets/61830362/ba05edfb-8617-420f-83b6-915e2a9d3176)
 
 ## Inspiratie - Ontwerpen
 ### Parallax:
