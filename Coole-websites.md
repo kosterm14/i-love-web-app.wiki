@@ -7,3 +7,4 @@ Tijdens mijn onderzoek om mijn eigen website te maken heb ik veel mooie websites
 - https://www.firewatchgame.com/
 - https://cydstumpel.nl/
 - https://andagain.uk/
+- https://www.cosmos.so/
