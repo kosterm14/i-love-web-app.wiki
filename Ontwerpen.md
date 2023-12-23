@@ -43,8 +43,9 @@ Ik heb uiteindelijk 3 versies uit mijn morphological chart uitgewerkt
 - https://codepen.io/electerious/pen/gLLozQ
 - https://codepen.io/samdbeckham/pen/OPXPNp
 
-### Scroll animatie:
+### Scroll animatie/Layout:
 - https://www.learnworlds.com/parallax-scrolling-effects/
+- https://www.theoceanagency.org/
 
 ### Boek animatie:
 - https://www.google.com/search?q=book+opening+animation+gif&tbm=isch&ved=2ahUKEwi4-vze9aWDAxUW2AIHHXTLCx4Q2-cCegQIABAA&oq=book+opening+animation+gif&gs_lcp=CgNpbWcQAzIECCMQJ1AAWABguQRoAHAAeACAATeIATeSAQExmAEAqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=5AKHZbj4Dpawi-gP9Jav8AE&bih=776&biw=1536
