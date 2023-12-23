@@ -29,3 +29,7 @@ Hier kan je dan bijvoorbeeld dingen in doen die ik buiten de les geleerd heb in 
 - Parallax:
 - Scroll animatie: Ik ga verschillende varianten van de animatie voor deze sectie van mijn pagina schetsen in een morphological chart om zo te visualiseren welke het beste bij mijn visie van de website past.
 - Boek animatie:
+
+## Figma ontwerp
+
+## Morphological chart - Scroll animatie
