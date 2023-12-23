@@ -6,7 +6,7 @@ Ik wou altijd al graag iets kunnen maken met een combinatie van het parallax eff
 Source: [https://www.firewatchgame.com/](https://www.firewatchgame.com/)
 
 Dit effect ziet er voor mij zo professioneel en indrukwekkend uit. Het enige probleem is hoe intimiderend het is. Ik zou nooit denken dat ik het in me had om dit te maken.
-Ik heb nu twee weken de tijd, why not try? Als het niet lukt probeer ik wel iets anders.
+Ik heb nu twee weken de tijd, why not try? Wat heb ik te verliezen (naast tijd). Als het niet lukt probeer ik wel iets anders.
 
 Oke dus je begint met een parallax, daarna kom je bij de main content. Ik wil misschien alles op 1 page houden. Je komt dan alles te zien met een scroll animatie ofzo.
 
@@ -21,8 +21,11 @@ Hierna kom je op een ander soort content, misschien met een boek die openklapt w
 Hier kan je dan bijvoorbeeld dingen in doen die ik buiten de les geleerd heb in verschillende hoofdstukken van het boek waar je doorheen kan bladeren.
 
 ## Knelpunten
-### Parallax
+- Parallax: Dit effect is best complex en ik heb geen idee waar ik überhaupt moet beginnen aangezien ik nog nooit iets ook maar dicht bij dit gedaan heb.
+- Scroll animatie: Ik weet niet wat voor animatie ik wil en als je het idee niet kan visualiseren kun je het ook niet maken.
+- Boek animatie: Om de bladzijden te laten animeren zou ik zelf een boek moeten maken met CSS. Als ik een image zou gebruiken zou ik het niet kunnen animeren.
 
-### Scroll animaties
-
-### Boek
+### Mogelijke oplossingen
+- Parallax:
+- Scroll animatie: Ik ga verschillende varianten van de animatie voor deze sectie van mijn pagina schetsen in een morphological chart om zo te visualiseren welke het beste bij mijn visie van de website past.
+- Boek animatie:
