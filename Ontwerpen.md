@@ -30,6 +30,18 @@ Hier kan je dan bijvoorbeeld dingen in doen die ik buiten de les geleerd heb in 
 - Scroll animatie: Ik ga verschillende varianten van de animatie voor deze sectie van mijn pagina schetsen in een morphological chart om zo te visualiseren welke het beste bij mijn visie van de website past.
 - Boek animatie:
 
+## Inspiratie
+Parallax:
+https://codepen.io/isladjan/pen/abdyPBw
+https://www.firewatchgame.com/
+https://codepen.io/electerious/pen/gLLozQ
+
+Scroll animatie:
+https://www.learnworlds.com/parallax-scrolling-effects/
+
+Boek animatie:
+https://www.google.com/search?q=book+opening+animation+gif&tbm=isch&ved=2ahUKEwi4-vze9aWDAxUW2AIHHXTLCx4Q2-cCegQIABAA&oq=book+opening+animation+gif&gs_lcp=CgNpbWcQAzIECCMQJ1AAWABguQRoAHAAeACAATeIATeSAQExmAEAqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=5AKHZbj4Dpawi-gP9Jav8AE&bih=776&biw=1536
+
 ## Figma ontwerp
 
 ## Morphological chart - Scroll animatie
