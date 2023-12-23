@@ -31,11 +31,10 @@ Hier kan je dan bijvoorbeeld dingen in doen die ik buiten de les geleerd heb in 
 - Boek animatie: Ik moet het boek zo simpel mogelijk proberen te houden om niet te veel css animaties te hoeven stacken.
 
 ## Morphological chart - Layout
-Ik heb een morphological chart gemaakt 
-
+Ik heb een morphological chart gemaakt van de vormgeving van de layout van mijn webpagina. Zo kan ik visualiseren welke layout het beste bij mijn visie van de website past.
 
 ## Figma ontwerpen
-Ik heb uiteindelijk 3 versies uitgewerkt
+Ik heb uiteindelijk 3 versies uit mijn morphological chart uitgewerkt
 
 ## Inspiratie - Ontwerpen
 ### Parallax:
