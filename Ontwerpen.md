@@ -47,3 +47,4 @@ Hier kan je dan bijvoorbeeld dingen in doen die ik buiten de les geleerd heb in 
 
 ### Boek animatie:
 - https://www.google.com/search?q=book+opening+animation+gif&tbm=isch&ved=2ahUKEwi4-vze9aWDAxUW2AIHHXTLCx4Q2-cCegQIABAA&oq=book+opening+animation+gif&gs_lcp=CgNpbWcQAzIECCMQJ1AAWABguQRoAHAAeACAATeIATeSAQExmAEAqgELZ3dzLXdpei1pbWfAAQE&sclient=img&ei=5AKHZbj4Dpawi-gP9Jav8AE&bih=776&biw=1536
+- https://codepen.io/dhanishgajjar/pen/bjaYYo
