@@ -28,7 +28,7 @@ Hier kan je dan bijvoorbeeld dingen in doen die ik buiten de les geleerd heb in 
 ### Mogelijke oplossingen
 - Parallax: Veel onderzoek doen, inspiratie opdoen en tutorials kijken.
 - Scroll animatie: Ik ga verschillende varianten van de layout van mijn pagina schetsen in een morphological chart om zo te visualiseren welke het beste bij mijn visie van de website past.
-- Boek animatie: In plaats van een boek kan ik ook 
+- Boek animatie: Ik moet het boek zo simpel mogelijk proberen te houden om niet te veel css animaties te hoeven stacken.
 
 ## Morphological chart - Layout
 Ik heb een morphological chart gemaakt 
