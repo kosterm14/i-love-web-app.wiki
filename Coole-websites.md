@@ -1,4 +1,4 @@
-Tijdens mijn onderzoek om mijn eigen website te maken heb ik veel geweldige websites gevonden en die wou ik ergens bewaren:)
+Tijdens mijn onderzoek om mijn eigen website te maken heb ik veel mooie websites gevonden en die wou ik ergens bewaren:)
 
 - https://dogstudio.co/
 - http://jessandruss.us/
