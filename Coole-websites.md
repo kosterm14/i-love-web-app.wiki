@@ -4,3 +4,4 @@ Tijdens mijn onderzoek om mijn eigen website te maken heb ik veel mooie websites
 - http://jessandruss.us/
 - https://qodeinteractive.com/catalog/
 - https://www.firewatchgame.com/
+- https://cydstumpel.nl/
