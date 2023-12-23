@@ -31,7 +31,7 @@ Hier kan je dan bijvoorbeeld dingen in doen die ik buiten de les geleerd heb in 
 - Boek animatie:
 
 ## Figma ontwerp
-![image](https://github.com/kosterm14/i-love-web-app/assets/61830362/41bdc8a5-982f-4b91-bc5e-ab526184812f)
+
 
 ## Morphological chart - Scroll animatie
 
