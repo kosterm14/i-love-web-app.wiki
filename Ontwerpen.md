@@ -1,5 +1,5 @@
 - [Brainstormen](https://github.com/kosterm14/i-love-web-app/wiki/Ontwerpen#brainstormen)
-- [Knelpunten - Ontwerpen](https://github.com/kosterm14/i-love-web-app/wiki/Ontwerpen#knelpunten---ontwerpen)
+- Knelpunten - Ontwerpen
 - [Morphological chart - Layout](https://github.com/kosterm14/i-love-web-app/wiki/Ontwerpen#morphological-chart---layout)
 - [Figma ontwerpen](https://github.com/kosterm14/i-love-web-app/wiki/Ontwerpen#figma-ontwerpen)
 - [Inspiratie - Ontwerpen](https://github.com/kosterm14/i-love-web-app/wiki/Ontwerpen#inspiratie---ontwerpen)
