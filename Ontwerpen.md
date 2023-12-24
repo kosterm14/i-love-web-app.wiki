@@ -44,7 +44,7 @@ Ik begon door iets te ontwerpen voor het parallax effect. Dit moest iets zijn me
 
 Ik zocht inspiratie en besloot dat ik iets wou doen met bergen en bomen.
 
-<img src= "https://github.com/kosterm14/i-love-web-app/assets/61830362/29976114-7ad9-4d3c-9b6b-a2c755a50eec" width= 50%>
+<img src= "https://github.com/kosterm14/i-love-web-app/assets/61830362/29976114-7ad9-4d3c-9b6b-a2c755a50eec" width= 60%>
 
 Ik vond in een [codepen](https://codepen.io/samdbeckham/pen/OPXPNp) een perfect voorbeeld en heb de layers hieruit genomen.
 
