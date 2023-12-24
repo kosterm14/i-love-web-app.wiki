@@ -40,6 +40,10 @@ Ik heb uiteindelijk 4 versies uit mijn morphological chart uitgewerkt
 
 Ik heb advies gevraagd van een klasgenoot (Ivar) en we kwamen samen uit op de 4e optie dus ik ga waarschijnlijk die uitwerken in code. Ik vroeg ook familieleden welke optie ze beter vonden en ze zeiden ook de 4e.
 
+Ik heb van die layout een wide versie ontworpen voor grotere schermen. Het idee is dat de normale layout hetzelfde blijft op mobiel.
+
+![image](https://github.com/kosterm14/i-love-web-app/assets/61830362/be935329-3b38-4b8c-9c7d-26aff5cf81bd)
+
 ## Inspiratie - Ontwerpen
 ### Parallax:
 - https://codepen.io/isladjan/pen/abdyPBw
