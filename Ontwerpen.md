@@ -29,12 +29,12 @@ Hier kan je dan bijvoorbeeld dingen in doen die ik buiten de les geleerd heb in 
 ## Knelpunten - Ontwerpen
 - Parallax: Dit effect is best complex en ik heb geen idee waar ik überhaupt moet beginnen aangezien ik nog nooit iets ook maar dicht bij dit gedaan heb. Ook ga ik ergens assets moeten vinden voor de layers (of ik moet ze zelf maken).
 - Scroll animatie: Ik weet niet wat voor layout ik wil voor mijn main content. Als je het idee niet kunt visualiseren kun je het ook niet maken.
-- Boek animatie: Om de bladzijden te laten animeren zou ik zelf een boek moeten maken met CSS. Als ik een image zou gebruiken zou ik het niet kunnen animeren.
+- Boek animatie: Om de bladzijden te laten animeren zou ik zelf een boek moeten maken met CSS. Als ik een image zou gebruiken zou ik het niet kunnen animeren. Moet nog content verzamelen voor in het boek.
 
 ### Mogelijke oplossingen
-- Parallax: Veel onderzoek doen, inspiratie opdoen en tutorials kijken.
+- Parallax: Veel onderzoek doen, inspiratie opdoen en tutorials kijken. Kijken of ik ergens layers kan halen uit een bestaande open-source parallax.
 - Scroll animatie: Ik ga verschillende varianten van de layout van mijn pagina schetsen in een morphological chart om zo te visualiseren welke het beste bij mijn visie van de website past.
-- Boek animatie: Ik moet het boek zo simpel mogelijk proberen te houden om niet te veel css animaties te hoeven stacken.
+- Boek animatie: Ik moet het boek zo simpel mogelijk proberen te houden om niet te veel css animaties te hoeven stacken. Dingen die ik buiten de les geleerd heb als content voor het boek.
 
 ## Morphological chart - Layout
 Ik heb een morphological chart gemaakt van de vormgeving van de layout van mijn webpagina. Zo kan ik visualiseren welke layout het beste bij mijn visie van de website past.
