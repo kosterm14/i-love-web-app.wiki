@@ -1,3 +1,9 @@
+- [Brainstormen](https://github.com/kosterm14/i-love-web-app/wiki/Ontwerpen#brainstormen)
+- [Knelpunten](https://github.com/kosterm14/i-love-web-app/wiki/Ontwerpen#knelpunten)
+- [Morphological chart - Layout](https://github.com/kosterm14/i-love-web-app/wiki/Ontwerpen#morphological-chart---layout)
+- [Figma ontwerpen](https://github.com/kosterm14/i-love-web-app/wiki/Ontwerpen#figma-ontwerpen)
+- [Inspiratie - Ontwerpen](https://github.com/kosterm14/i-love-web-app/wiki/Ontwerpen#inspiratie---ontwerpen)
+
 ## Brainstormen
 Ik wou altijd al graag iets kunnen maken met een combinatie van het parallax effect en scroll animations.
 
