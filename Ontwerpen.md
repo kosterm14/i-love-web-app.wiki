@@ -36,9 +36,9 @@ Ik heb een morphological chart gemaakt van de vormgeving van de layout van mijn 
 ## Figma ontwerpen
 Ik heb uiteindelijk 4 versies uit mijn morphological chart uitgewerkt
 
-![image](https://github.com/kosterm14/i-love-web-app/assets/61830362/1f92ac7b-ba96-4e72-bc4f-c628a3ace073)
+![image](https://github.com/kosterm14/i-love-web-app/assets/61830362/068f4469-8872-46da-9cc7-1381491c8078)
 
-Ik heb advies gevraagd van een klasgenoot (Ivar) en we kwamen samen uit op de 4e optie dus ik ga waarschijnlijk die uitwerken in code
+Ik heb advies gevraagd van een klasgenoot (Ivar) en we kwamen samen uit op de 4e optie dus ik ga waarschijnlijk die uitwerken in code. Ik vroeg ook familieleden welke optie ze beter vonden en ze zeiden ook de 4e.
 
 ## Inspiratie - Ontwerpen
 ### Parallax:
