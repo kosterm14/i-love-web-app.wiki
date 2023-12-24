@@ -39,7 +39,7 @@ Hier kan je dan bijvoorbeeld dingen in doen die ik buiten de les geleerd heb in 
 ## Morphological chart - Layout
 Ik heb een morphological chart gemaakt van de vormgeving van de layout van mijn webpagina. Zo kan ik visualiseren welke layout het beste bij mijn visie van de website past.
 
-![image](https://github.com/kosterm14/i-love-web-app/assets/61830362/ba20d3b1-3948-433f-a55c-0cfb648a3518)
+![image](https://github.com/kosterm14/i-love-web-app/assets/61830362/52ef56e1-8aab-413f-8e69-d1dda60928bc)
 
 ## Figma ontwerpen
 Ik begon door iets te ontwerpen voor het parallax effect. Dit moest iets zijn met veel layers.
