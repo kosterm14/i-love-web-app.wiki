@@ -1,5 +1,5 @@
 - [Brainstormen](https://github.com/kosterm14/i-love-web-app/wiki/Ontwerpen#brainstormen)
-- [Knelpunten](https://github.com/kosterm14/i-love-web-app/wiki/Ontwerpen#knelpunten)
+- [Knelpunten - Ontwerpen](https://github.com/kosterm14/i-love-web-app/wiki/Ontwerpen#knelpunten--- ontwerpen)
 - [Morphological chart - Layout](https://github.com/kosterm14/i-love-web-app/wiki/Ontwerpen#morphological-chart---layout)
 - [Figma ontwerpen](https://github.com/kosterm14/i-love-web-app/wiki/Ontwerpen#figma-ontwerpen)
 - [Inspiratie - Ontwerpen](https://github.com/kosterm14/i-love-web-app/wiki/Ontwerpen#inspiratie---ontwerpen)
@@ -26,7 +26,7 @@ Hierna kom je op een ander soort content, misschien met een boek die openklapt w
 
 Hier kan je dan bijvoorbeeld dingen in doen die ik buiten de les geleerd heb in verschillende hoofdstukken van het boek waar je doorheen kan bladeren.
 
-## Knelpunten
+## Knelpunten - Ontwerpen
 - Parallax: Dit effect is best complex en ik heb geen idee waar ik überhaupt moet beginnen aangezien ik nog nooit iets ook maar dicht bij dit gedaan heb. Ook ga ik ergens assets moeten vinden voor de layers (of ik moet ze zelf maken).
 - Scroll animatie: Ik weet niet wat voor layout ik wil voor mijn main content. Als je het idee niet kunt visualiseren kun je het ook niet maken.
 - Boek animatie: Om de bladzijden te laten animeren zou ik zelf een boek moeten maken met CSS. Als ik een image zou gebruiken zou ik het niet kunnen animeren.
