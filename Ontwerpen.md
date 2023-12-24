@@ -40,7 +40,21 @@ Hier kan je dan bijvoorbeeld dingen in doen die ik buiten de les geleerd heb in 
 Ik heb een morphological chart gemaakt van de vormgeving van de layout van mijn webpagina. Zo kan ik visualiseren welke layout het beste bij mijn visie van de website past.
 
 ## Figma ontwerpen
-Ik heb uiteindelijk 4 versies uit mijn morphological chart uitgewerkt
+Ik begon door iets te ontwerpen voor het parallax effect. Dit moest iets zijn met veel layers.
+
+Ik zocht inspiratie en besloot dat ik iets wou doen met bergen en bomen.
+
+<img src= "https://github.com/kosterm14/i-love-web-app/assets/61830362/29976114-7ad9-4d3c-9b6b-a2c755a50eec" width= 50%>
+
+Ik vond in een [codepen](https://codepen.io/samdbeckham/pen/OPXPNp) een perfect voorbeeld en heb de layers hieruit genomen.
+
+Ik maakte twee variaties door wat dingen uit de images te editen of juist layers toe te voegen en koos degene die ik het beste vond.
+
+<img src= "https://github.com/kosterm14/i-love-web-app/assets/61830362/72412434-74aa-4ce0-acdf-89649efa52c0" width= 50%>
+
+Dit werd de tweede optie omdat ik het gevoel had dat de watchtower uit de eerste optie teveel aandacht naar zich trok. Ook vond ik de lucht te leeg in de eerst dus heb ik wat meer wolken toegevoegd.
+
+Ik heb uiteindelijk 4 versies van de layout uit mijn morphological chart uitgewerkt
 
 ![image](https://github.com/kosterm14/i-love-web-app/assets/61830362/068f4469-8872-46da-9cc7-1381491c8078)
 
