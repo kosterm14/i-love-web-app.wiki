@@ -64,6 +64,8 @@ Ik heb van die layout een wide versie ontworpen voor grotere schermen. Het idee 
 
 ![image](https://github.com/kosterm14/i-love-web-app/assets/61830362/be935329-3b38-4b8c-9c7d-26aff5cf81bd)
 
+Zoals je kunt zien heb ik voor nu besloten het "boek animatie" gedeelte weg te laten.
+
 ## Inspiratie - Ontwerpen
 ### Parallax:
 - https://codepen.io/isladjan/pen/abdyPBw
