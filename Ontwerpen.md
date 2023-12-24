@@ -50,7 +50,7 @@ Ik vond in een [codepen](https://codepen.io/samdbeckham/pen/OPXPNp) een perfect 
 
 Ik maakte twee variaties door wat dingen uit de images te editen of juist layers toe te voegen en koos degene die ik het beste vond.
 
-<img src= "https://github.com/kosterm14/i-love-web-app/assets/61830362/72412434-74aa-4ce0-acdf-89649efa52c0" width= 50%>
+<img src= "https://github.com/kosterm14/i-love-web-app/assets/61830362/72412434-74aa-4ce0-acdf-89649efa52c0" width= 70%>
 
 Dit werd de tweede optie omdat ik het gevoel had dat de watchtower uit de eerste optie teveel aandacht naar zich trok. Ook vond ik de lucht te leeg in de eerst dus heb ik wat meer wolken toegevoegd.
 
