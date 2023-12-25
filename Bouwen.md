@@ -1,4 +1,6 @@
 ## Parallax
+### Scroll trigger
+
 
 ## Scroll animatie
 
@@ -17,6 +19,7 @@
 ## Inspiratie - Bouwen
 ### Parallax:
 - https://youtu.be/sLX82OTCZRM?si=Za9tFM7VaFBLdnxt
+- https://gsap.com/docs/v3/Plugins/ScrollTrigger/
 
 ### Scroll animatie/Layout:
 - 
