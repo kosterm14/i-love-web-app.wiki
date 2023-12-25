@@ -5,7 +5,7 @@ Ik begon door mijn 7 layers op elkaar te positioneren met behulp van [deze](http
 
 Ik kwam erachter dat ik mijn parallax kon maken met behulp van GSAP. Ik had hier al een keer eerder van gehoord omdat Cyd het er soms over heeft. Ik kwam via de GSAP website op ScrollTrigger.
 
-### Scroll trigger
+### ScrollTrigger
 
 
 ## Scroll animatie
