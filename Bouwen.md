@@ -34,7 +34,7 @@ Ik kreeg hierdoor een error `SyntaxError: Cannot use import statement outside a 
 ```
 
 ### ScrollTrigger animatie
-Ik teste ScrollTrigger uit door een simpele animatie te proberen die mijn heading 500 pixels beweegt. Hierin is de h2 de scrollTrigger, dit betekent dat deze code begint als de trigger (de h2) in de viewport komt en die h2 dan 500 pixels naar rechts beweegt.
+Ik teste ScrollTrigger uit door een simpele tween te proberen die mijn heading 500 pixels beweegt. Hierin is de h2 de scrollTrigger, dit betekent dat deze code begint als de trigger (de h2) in de viewport komt en die h2 dan 500 pixels naar rechts beweegt.
 
 ```js
 gsap.to(".h2", {
@@ -43,7 +43,7 @@ gsap.to(".h2", {
 });
 ````
 
-Ik kreeg toen deze error `TypeError: Cannot read properties of undefined (reading 'querySelectorAll')`. Dit kwam doordat ik in Svelte werk en de GSAP functie opgeroepen wordt voordat er waarden gegeven zijn aan de properties. Ik heb dit gefixt door het in een onMount te zetten.
+Ik kreeg toen deze error `TypeError: Cannot read properties of undefined (reading 'querySelectorAll')`. Dit kwam doordat ik in Svelte werk en de GSAP functie opgeroepen wordt voordat er waarden gegeven zijn aan de properties. Ik heb dit gefixt door de tween in een onMount te zetten.
 
 ## Scroll animatie
 
