@@ -34,11 +34,11 @@ Ik kreeg hierdoor een error `SyntaxError: Cannot use import statement outside a 
 ```
 
 ### ScrollTrigger animatie
-Ik teste ScrollTrigger uit door een simpele animatie te proberen die mijn heading 400 pixels beweegt. Hierin is de heading de scrollTrigger, dit betekent dat deze code begint als de trigger (de heading) in de viewport komt.
+Ik teste ScrollTrigger uit door een simpele animatie te proberen die mijn heading 500 pixels beweegt. Hierin is de h2 de scrollTrigger, dit betekent dat deze code begint als de trigger (de h2) in de viewport komt en die h2 dan 500 pixels naar rechts beweegt.
 
-```svelte
-gsap.to(".heading", {
-    scrollTrigger: ".heading",
+```js
+gsap.to(".h2", {
+    scrollTrigger: ".h2",
     x: 500,
 });
 ````
