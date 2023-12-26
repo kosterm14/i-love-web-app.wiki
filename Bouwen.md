@@ -5,8 +5,31 @@ Ik begon door mijn 7 layers op elkaar te positioneren met behulp van [deze](http
 
 Ik kwam erachter dat ik mijn parallax kon maken met behulp van GSAP. Ik had hier al een keer eerder van gehoord omdat Cyd het er soms over heeft. Ik kwam via de GSAP website op [ScrollTrigger](https://gsap.com/docs/v3/Plugins/ScrollTrigger/).
 
-### ScrollTrigger
+## GSAP
+### Installatie
+Ik vond [hier](https://gsap.com/docs/v3/Installation/) in de GSAP docs welke stappen ik moest nemen om te installeren wat ik nodig had.
+Ik begon door GSAP te installeren in de terminal. 
 
+`npm install gsap`
+
+Ik importeer daarna GSAP en de ScrollTrigger plugin in een <script> tag
+
+`import { gsap } from "gsap";`
+    
+`import { ScrollTrigger } from "gsap/ScrollTrigger";`
+
+Ten slot register ik de plugin om ervoor te zorgen dat het goed samen werkt met de GSAP core.
+
+`gsap.registerPlugin(ScrollTrigger);`
+
+```js
+<script>
+    import { gsap } from "gsap";
+    import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+    gsap.registerPlugin(ScrollTrigger);
+</script>
+```
 
 ## Scroll animatie
 
