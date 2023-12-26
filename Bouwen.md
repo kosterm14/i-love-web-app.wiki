@@ -22,6 +22,8 @@ Ten slot register ik de plugin om ervoor te zorgen dat het goed samen werkt met 
 
 `gsap.registerPlugin(ScrollTrigger);`
 
+Ik kreeg hierdoor een error `SyntaxError: Cannot use import statement outside a module`. Ik heb ScrollTrigger een beetje anders geimporteerd door `import { ScrollTrigger } from "gsap/dist/ScrollTrigger";` te gebruiken en nu werkt het wel.
+
 ```svelte
 <script>
     import { gsap } from "gsap";
