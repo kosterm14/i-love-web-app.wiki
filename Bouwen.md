@@ -37,10 +37,10 @@ Ik kreeg hierdoor een error `SyntaxError: Cannot use import statement outside a 
 Ik teste ScrollTrigger uit door een simpele animatie te proberen die mijn heading 400 pixels beweegt. Hierin is de heading de scrollTrigger, dit betekent dat deze code begint als de trigger (de heading) in de viewport komt.
 
 ```svelte
-        gsap.to(".heading", {
-            scrollTrigger: ".heading",
-            x: 500,
-        });
+  gsap.to(".heading", {
+      scrollTrigger: ".heading",
+      x: 500,
+  });
 ````
 
 Ik kreeg toen deze error `TypeError: Cannot read properties of undefined (reading 'querySelectorAll')`. Dit kwam doordat ik in Svelte werk en de GSAP functie opgeroepen wordt voordat er waarden gegeven zijn aan de properties. Ik heb dit gefixt door het in een onMount te zetten.
