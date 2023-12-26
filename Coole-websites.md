@@ -9,3 +9,4 @@ Tijdens mijn onderzoek om mijn eigen website te maken heb ik veel mooie websites
 - https://andagain.uk/
 - https://www.cosmos.so/
 - https://www.theoceanagency.org/
+- https://makepill.com/en
