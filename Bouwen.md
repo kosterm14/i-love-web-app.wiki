@@ -61,7 +61,7 @@ Ik kreeg toen deze error `TypeError: Cannot read properties of undefined (readin
 - https://gsap.com/docs/v3/Plugins/ScrollTrigger/
 
 ### Scroll animatie/Layout:
-- 
+- https://gsap.com/docs/v3/Plugins/ScrollTrigger/
 
 ### Boek animatie:
 - https://codepen.io/lina994/pen/qBXGvby
