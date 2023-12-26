@@ -22,7 +22,7 @@ Ten slot register ik de plugin om ervoor te zorgen dat het goed samen werkt met 
 
 `gsap.registerPlugin(ScrollTrigger);`
 
-```js
+```svelte
 <script>
     import { gsap } from "gsap";
     import { ScrollTrigger } from "gsap/ScrollTrigger";
