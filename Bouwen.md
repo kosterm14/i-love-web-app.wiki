@@ -45,19 +45,15 @@ gsap.to(".h2", {
 
 Ik kreeg toen deze error `TypeError: Cannot read properties of undefined (reading 'querySelectorAll')`. Dit kwam doordat ik in Svelte werk en de GSAP functie opgeroepen wordt voordat er waarden gegeven zijn aan de properties. Ik heb dit gefixt door de tween in een onMount te zetten.
 
-## Scroll animatie
-
-## Boek animatie
-
 ## Knelpunten - Bouwen
-- Parallax:
-- Scroll animatie:
-- Boek animatie:
+- Parallax: Ik kwam erachter dat ik GSAP moet gaan gebruiken voor het maken van tweens om mijn parallax te maken. GSAP onder de knie krijgen gaat een moeilijke taak zijn.
+- Scroll animatie: Ik ga binnen GSAP veel dingen moeten leren om smooth mijn pagina te animeren on scroll. Dit zijn dingen als scrollTrigger, toggleActions, pinning, snapping, etc.
+- Boek animatie: Ik ben van gedachte veranderd en denk niet meer dat dit idee past bij mijn visie van de website. Ik ga iets nieuws moeten bedenken voor dit deel van de website.
 
 ### Mogelijke oplossingen
-- Parallax:
-- Scroll animatie:
-- Boek animatie:
+- Parallax: Ik ga de GSAP docs doornemen en Youtube tutorials kijken om GSAP onder de knie proberen te krijgen en zo het parallax effect te maken.
+- Scroll animatie: Er is een 20 min [tutorial video](https://gsap.com/docs/v3/Plugins/ScrollTrigger/) te vinden in de GSAP docs die uitleg geeft over de verschillende opties die ik nodig kan hebben. Ik moet deze bestuderen en leren.
+- Boek animatie: Ik wil me meer gaan focussen op het GSAP gedeelte van de website en dit uitbreiden in plaats van een nieuw niet-gerelateerde interactie toevoegen.
 
 ## Inspiratie - Bouwen
 ### Parallax:
