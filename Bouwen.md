@@ -24,15 +24,6 @@ Ten slot register ik de plugin om ervoor te zorgen dat het goed samen werkt met 
 
 Ik kreeg hierdoor een error `SyntaxError: Cannot use import statement outside a module`. Ik heb GSAP en ScrollTrigger een beetje anders geimporteerd door "gsap/dist/" te gebruiken in plaats van "gsap/" en nu werkt het wel.
 
-### Compatibility
-Hoewel het me lukte GSAP te gebruiken is het me nooit gelukt om de ScrollTrigger plugin werkend te krijgen en ik krijg het gevoel dat dit door Svelte komt. Ik ga proberen mijn website te herbouwen in plain HTML, CSS en JS om te kijken of het dan wel werkt.
-
-```js
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
-```
-Installatie is makkelijker voor vanilla html, je hoeft alleen deze twee scripts toe te voegen.
-
 ```svelte
 <script>
     import { gsap } from "gsap/dist/gsap";
@@ -41,6 +32,15 @@ Installatie is makkelijker voor vanilla html, je hoeft alleen deze twee scripts 
     gsap.registerPlugin(ScrollTrigger);
 </script>
 ```
+
+### Compatibility
+Hoewel het me lukte GSAP te gebruiken is het me nooit gelukt om de ScrollTrigger plugin werkend te krijgen en ik krijg het gevoel dat dit door Svelte komt. Ik ga proberen mijn website te herbouwen in plain HTML, CSS en JS om te kijken of het dan wel werkt.
+
+```js
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
+```
+Installatie is makkelijker voor vanilla html, je hoeft alleen deze twee scripts toe te voegen.
 
 ### ScrollTrigger animatie
 Ik teste ScrollTrigger uit door een simpele tween te proberen die mijn heading 500 pixels beweegt. Hierin is de h2 de scrollTrigger, dit betekent dat deze code begint als de trigger (de h2) in de viewport komt en die h2 dan 500 pixels naar rechts beweegt.
