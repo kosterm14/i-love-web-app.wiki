@@ -27,6 +27,12 @@ Ik kreeg hierdoor een error `SyntaxError: Cannot use import statement outside a 
 ### Compatibility
 Hoewel het me lukte GSAP te gebruiken is het me nooit gelukt om de ScrollTrigger plugin werkend te krijgen en ik krijg het gevoel dat dit door Svelte komt. Ik ga proberen mijn website te herbouwen in plain HTML, CSS en JS om te kijken of het dan wel werkt.
 
+```js
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
+```
+Installatie is makkelijker voor vanilla html, je hoeft alleen deze twee scripts toe te voegen.
+
 ```svelte
 <script>
     import { gsap } from "gsap/dist/gsap";
