@@ -14,7 +14,7 @@ Ik begon door GSAP te installeren in de terminal.
 
 Ik importeer daarna GSAP en de ScrollTrigger plugin in een <script> tag
 
-`import { gsap } from "gsap/dist/gsap";`
+`import { gsap } from "gsap";`
     
 `import { ScrollTrigger } from "gsap/ScrollTrigger";`
 
@@ -22,11 +22,11 @@ Ten slot register ik de plugin om ervoor te zorgen dat het goed samen werkt met 
 
 `gsap.registerPlugin(ScrollTrigger);`
 
-Ik kreeg hierdoor een error `SyntaxError: Cannot use import statement outside a module`. Ik heb ScrollTrigger een beetje anders geimporteerd door `import { ScrollTrigger } from "gsap/dist/ScrollTrigger";` te gebruiken en nu werkt het wel.
+Ik kreeg hierdoor een error `SyntaxError: Cannot use import statement outside a module`. Ik heb GSAP en ScrollTrigger een beetje anders geimporteerd door "gsap/dist/" te gebruiken in plaats van "gsap/" en nu werkt het wel.
 
 ```svelte
 <script>
-    import { gsap } from "gsap";
+    import { gsap } from "gsap/dist/gsap";
     import { ScrollTrigger } from "gsap/dist/ScrollTrigger";
 
     gsap.registerPlugin(ScrollTrigger);
