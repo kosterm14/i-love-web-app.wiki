@@ -33,7 +33,7 @@ Ik kreeg hierdoor een error `SyntaxError: Cannot use import statement outside a 
 </script>
 ```
 
-### Compatibility
+### Compatibility problemen (ScrollTrigger en Svelte)
 Hoewel het me lukte GSAP te gebruiken is het me nooit gelukt om de ScrollTrigger plugin werkend te krijgen en ik krijg het gevoel dat dit door Svelte komt. Ik ga proberen mijn website te herbouwen in plain HTML, CSS en JS om te kijken of het dan wel werkt.
 
 ```js
@@ -41,6 +41,8 @@ Hoewel het me lukte GSAP te gebruiken is het me nooit gelukt om de ScrollTrigger
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
 ```
 Installatie is makkelijker voor vanilla html, je hoeft alleen deze twee scripts toe te voegen.
+
+En zoals verwacht werkt het nu wel, het probleem lag dus bij svelte.
 
 ### ScrollTrigger animatie
 Ik teste ScrollTrigger uit door een simpele tween te proberen die mijn heading 500 pixels beweegt. Hierin is de h2 de scrollTrigger, dit betekent dat deze code begint als de trigger (de h2) in de viewport komt en die h2 dan 500 pixels naar rechts beweegt.
@@ -51,8 +53,6 @@ gsap.to(".h2", {
     x: 500,
 });
 ````
-
-Ik kreeg toen deze error `TypeError: Cannot read properties of undefined (reading 'querySelectorAll')`. Dit kwam doordat ik in Svelte werk en de GSAP functie opgeroepen wordt voordat er waarden gegeven zijn aan de properties. Ik heb dit gefixt door de tween in een onMount te zetten.
 
 ## Knelpunten - Bouwen
 - Parallax: Ik kwam erachter dat ik GSAP moet gaan gebruiken voor het maken van tweens om mijn parallax te maken. GSAP onder de knie krijgen gaat een moeilijke taak zijn.
