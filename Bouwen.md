@@ -24,6 +24,9 @@ Ten slot register ik de plugin om ervoor te zorgen dat het goed samen werkt met 
 
 Ik kreeg hierdoor een error `SyntaxError: Cannot use import statement outside a module`. Ik heb GSAP en ScrollTrigger een beetje anders geimporteerd door "gsap/dist/" te gebruiken in plaats van "gsap/" en nu werkt het wel.
 
+### Compatibility
+Hoewel het me lukte GSAP te gebruiken is het me nooit gelukt om de ScrollTrigger plugin werkend te krijgen en ik krijg het gevoel dat dit door Svelte komt. Ik ga proberen mijn website te herbouwen in plain HTML, CSS en JS om te kijken of het dan wel werkt.
+
 ```svelte
 <script>
     import { gsap } from "gsap/dist/gsap";
