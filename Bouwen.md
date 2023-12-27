@@ -14,7 +14,7 @@ Ik begon door GSAP te installeren in de terminal.
 
 Ik importeer daarna GSAP en de ScrollTrigger plugin in een <script> tag
 
-`import { gsap } from "gsap";`
+`import { gsap } from "gsap/dist/gsap";`
     
 `import { ScrollTrigger } from "gsap/ScrollTrigger";`
 
