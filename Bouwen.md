@@ -54,6 +54,10 @@ gsap.to(".h2", {
 });
 ````
 
+Zoals je ziet werkt het nu eindelijk:)
+
+![Video zonder titel ‐ Gemaakt met Clipchamp](https://github.com/kosterm14/i-love-web-app/assets/61830362/38311e08-7788-4e07-9244-22eedffff2e6)
+
 ## Knelpunten - Bouwen
 - Parallax: Ik kwam erachter dat ik GSAP moet gaan gebruiken voor het maken van tweens om mijn parallax te maken. GSAP onder de knie krijgen gaat een moeilijke taak zijn.
 - Scroll animatie: Ik ga binnen GSAP veel dingen moeten leren om smooth mijn pagina te animeren on scroll. Dit zijn dingen als scrollTrigger, toggleActions, pinning, snapping, etc.
