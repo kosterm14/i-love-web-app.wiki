@@ -1,3 +1,8 @@
+- Parallax
+- GSAP
+- Knelpunten - Bouwen
+- Inspiratie - Bouwen
+
 ## Parallax
 Ik begon door mijn 7 layers op elkaar te positioneren met behulp van [deze](https://youtu.be/sLX82OTCZRM?si=Za9tFM7VaFBLdnxt) tutorial. Dit is gewoon gedaan doormiddel van `position: absolute` waarmee je alle img's op dezelfde plek zet.
 
