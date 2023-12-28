@@ -15,12 +15,12 @@ Ik heb met behulp van GSAP, scrollTrigger en scrub uiteindelijk, zoals hieronder
 ![Video zonder titel ‐ Gemaakt met Clipchamp (1)](https://github.com/kosterm14/i-love-web-app/assets/61830362/91750030-454d-48b3-b72c-0b54f26fc506)
 
 ## GSAP
-[Installatie](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#installatie)
-[Compatibility problemen (ScrollTrigger en Svelte)](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#compatibility-problemen-scrolltrigger-en-svelte)
-[ScrollTrigger](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#scrolltrigger)
-[ToggleActions](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#toggleactions)
-[Start/End](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#startend)
-[Scrub](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#scrub)
+- [Installatie](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#installatie)
+- [Compatibility problemen (ScrollTrigger en Svelte)](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#compatibility-problemen-scrolltrigger-en-svelte)
+- [ScrollTrigger](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#scrolltrigger)
+- [ToggleActions](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#toggleactions)
+- [Start/End](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#startend)
+- [Scrub](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#scrub)
 
 ### Installatie
 Ik vond [hier](https://gsap.com/docs/v3/Installation/) in de GSAP docs welke stappen ik moest nemen om te installeren wat ik nodig had.
