@@ -56,8 +56,19 @@ gsap.to(".h2", {
 
 Zoals je ziet werkt het nu eindelijk:)
 
+### Scrub
+Ik heb mijn parallax hiermee gemaakt door elke layer een andere y waarde te geven en scrub toe te voegen. Hieronder is 1 van de 7 te zien voor voorbeeld purposes.
 
-Ik heb mijn parallax hiermee gemaakt door elke layer een andere waarde te geven en 
+```js
+gsap.to("#l0", {
+    scrollTrigger: {
+        scrub: true,
+    },
+    y: -250,
+});
+```
+
+Scrub zorgt ervoor dat de animatie smooth met de scrollbar mee beweegt in plaats van in 1 keer als de trigger gehit wordt. Zo beweegt de parallax de kant op, en met de snelheid waar je mee scrolt.
 
 ### ToggleActions
 Ik kwam erachter dat de bovenstaande scrollTrigger maar 1 keer zou triggeren de eerste keer dat de h2 in de viewport komt. De animatie was dus al voorbij als je terug naar boven scrolde. Je moest dan de hele pagina refreshen. Ik heb de tween hierop aangepast.
