@@ -1,6 +1,6 @@
 - [Parallax](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#parallax)
-- [GSAP](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#gsap)
 - [Knelpunten - Bouwen](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#knelpunten---bouwen)
+- [GSAP](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#gsap)
 - [Inspiratie - Bouwen](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#inspiratie---bouwen)
 
 ## Parallax
@@ -13,6 +13,16 @@ Ik kwam erachter dat ik mijn parallax kon maken met behulp van GSAP. Ik had hier
 Ik heb met behulp van GSAP, scrollTrigger en scrub uiteindelijk, zoals hieronder te zien is, mijn parallax afgemaakt. Een uitleg van wat deze woorden betekenen is hieronder te vinden in het kopje GSAP.
 
 ![Video zonder titel ‐ Gemaakt met Clipchamp (1)](https://github.com/kosterm14/i-love-web-app/assets/61830362/91750030-454d-48b3-b72c-0b54f26fc506)
+
+## Knelpunten - Bouwen
+- Parallax: Ik kwam erachter dat ik GSAP moet gaan gebruiken voor het maken van tweens om mijn parallax te maken. GSAP onder de knie krijgen gaat een moeilijke taak zijn.
+- Scroll animatie: Ik ga binnen GSAP veel dingen moeten leren om smooth mijn pagina te animeren on scroll. Dit zijn dingen als scrollTrigger, toggleActions, pinning, snapping, etc.
+- Boek animatie: Ik ben van gedachte veranderd en denk niet meer dat dit idee past bij mijn visie van de website. Ik ga iets nieuws moeten bedenken voor dit deel van de website.
+
+### Mogelijke oplossingen
+- Parallax: Ik ga de GSAP docs doornemen en Youtube tutorials kijken om GSAP onder de knie proberen te krijgen en zo het parallax effect te maken.
+- Scroll animatie: Er is een 20 min [tutorial video](https://gsap.com/docs/v3/Plugins/ScrollTrigger/) te vinden in de GSAP docs die uitleg geeft over de verschillende opties die ik nodig kan hebben. Ik moet deze bestuderen en leren.
+- Boek animatie: Ik wil me meer gaan focussen op het GSAP gedeelte van de website en dit uitbreiden in plaats van een nieuw niet-gerelateerde interactie toevoegen.
 
 ## GSAP
 - [Installatie](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#installatie)
@@ -123,16 +133,6 @@ gsap.to("#l0", {
 ```
 
 Scrub zorgt ervoor dat de animatie smooth met de scrollbar mee beweegt in plaats van in 1 keer als de trigger gehit wordt. Zo beweegt de parallax de kant op, en met de snelheid waar je mee scrolt.
-
-## Knelpunten - Bouwen
-- Parallax: Ik kwam erachter dat ik GSAP moet gaan gebruiken voor het maken van tweens om mijn parallax te maken. GSAP onder de knie krijgen gaat een moeilijke taak zijn.
-- Scroll animatie: Ik ga binnen GSAP veel dingen moeten leren om smooth mijn pagina te animeren on scroll. Dit zijn dingen als scrollTrigger, toggleActions, pinning, snapping, etc.
-- Boek animatie: Ik ben van gedachte veranderd en denk niet meer dat dit idee past bij mijn visie van de website. Ik ga iets nieuws moeten bedenken voor dit deel van de website.
-
-### Mogelijke oplossingen
-- Parallax: Ik ga de GSAP docs doornemen en Youtube tutorials kijken om GSAP onder de knie proberen te krijgen en zo het parallax effect te maken.
-- Scroll animatie: Er is een 20 min [tutorial video](https://gsap.com/docs/v3/Plugins/ScrollTrigger/) te vinden in de GSAP docs die uitleg geeft over de verschillende opties die ik nodig kan hebben. Ik moet deze bestuderen en leren.
-- Boek animatie: Ik wil me meer gaan focussen op het GSAP gedeelte van de website en dit uitbreiden in plaats van een nieuw niet-gerelateerde interactie toevoegen.
 
 ## Inspiratie - Bouwen
 ### Parallax:
