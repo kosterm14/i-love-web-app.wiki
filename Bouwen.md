@@ -44,7 +44,7 @@ Installatie is makkelijker voor vanilla html, je hoeft alleen deze twee scripts 
 
 En zoals verwacht werkt het nu wel, het probleem lag dus bij svelte.
 
-### ScrollTrigger animatie
+### ScrollTrigger
 Ik teste ScrollTrigger uit door een simpele tween te proberen die mijn heading 500 pixels beweegt. Hierin is de h2 de scrollTrigger, dit betekent dat deze code begint als de trigger (de h2) in de viewport komt en die h2 dan 500 pixels naar rechts beweegt.
 
 ```js
@@ -55,6 +55,45 @@ gsap.to(".h2", {
 ````
 
 Zoals je ziet werkt het nu eindelijk:)
+
+
+Ik heb mijn parallax hiermee gemaakt door elke layer een andere waarde te geven en 
+
+### ToggleActions
+Ik kwam erachter dat de bovenstaande scrollTrigger maar 1 keer zou triggeren de eerste keer dat de h2 in de viewport komt. De animatie was dus al voorbij als je terug naar boven scrolde. Je moest dan de hele pagina refreshen. Ik heb de tween hierop aangepast.
+
+```js
+gsap.to(".h2", {
+    scrollTrigger: {
+        trigger: ".h2",
+        toggleActions: "restart pause reverse pause",
+    },
+    x: '40%',
+});
+```
+
+Ik maak de scrollTrigger een object om zo toggleActions en een startwaarde toe te kunnen voegen. De trigger blijft de h2. Met de toggleActions kun je bepalen wat er met het element gebeurt als het de viewport entered en exit, van bovenaf en onder. 
+
+1. Met de eerste 'restart' waarde geef ik aan dat de animatie (van 40% naar rechts gaan) elke keer moet restarten als ik van bovenaf de h2 in de viewport breng. 
+2. Met de tweede 'pause' waarde geef ik aan dat de animatie moet pauzeren als je van bovenaf zo ver scrolt dat de h2 niet meer in de viewport is. Dit pauzeren van animaties die je niet ziet helpt met performance.
+3. Met de derde 'reverse' waarde geef ik aan dat als ik van onder scrol naar boven, en de h2 zo mijn viewport binnen komt, dat de animatie moet reversen (naar links dus in dit geval).
+4. Met de vierde 'pause' waarde doe ik hetzelfde als met de tweede, alleen van je van onderen naar boven scrolt.
+
+### Start/End
+Ik zag ook dat de animatie meteen begon als de h2 in de viewport was. Ik wou echter dat het even zou wachten tot de h2 in het midden van het scherm was.
+
+```js
+gsap.to(".h2", {
+    scrollTrigger: {
+        trigger: ".h2",
+        toggleActions: "restart pause reverse pause",
+        start: "top center",
+    },
+    x: '40%',
+});
+```
+
+Ik heb dit gedaan doormiddel van een 'start'. Start geeft in dit geval aan dat de animatie moet beginnen als de top van de h2 de center van de viewport bereikt. Pas als de h2 in het midden van de page is dus. Het einde van de animatie kun je ook zo beïnvloeden met een 'end'.
 
 ![Video zonder titel ‐ Gemaakt met Clipchamp](https://github.com/kosterm14/i-love-web-app/assets/61830362/38311e08-7788-4e07-9244-22eedffff2e6)
 
