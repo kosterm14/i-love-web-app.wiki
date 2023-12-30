@@ -1,7 +1,7 @@
 - [Parallax](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#parallax)
 - [Knelpunten - Bouwen](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#knelpunten---bouwen)
 - [GSAP](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#gsap)
-- SVG Path
+- [SVG Path](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#svg-path)
 - [Inspiratie - Bouwen](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#inspiratie---bouwen)
 
 ## Parallax
