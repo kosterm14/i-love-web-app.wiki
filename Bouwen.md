@@ -285,4 +285,4 @@ Dit zorgt voor het effect wat je hieronder ziet
 ### Mogelijke oplossingen
 - Responsive: Als ik ooit nog terug kom bij deze website ga ik @media query's gebruiken om het te laten werken op apparaten van een mobiel formaat.
 - Performance: Naast prefers-reduced-motion zou ik niet uit mijn hoofd weten wat ik kan doen voor een betere performance. Ik zou dit, indien ik verder zou werken aan deze website, verder moeten onderzoeken.
-- GSAP: Veel oefenen.
+- GSAP: Veel oefenen en veel onderzoek doen.
