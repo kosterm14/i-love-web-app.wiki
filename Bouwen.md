@@ -18,12 +18,12 @@ Ik heb met behulp van GSAP, scrollTrigger en scrub uiteindelijk, zoals hieronder
 
 ## Knelpunten - Bouwen
 - Parallax: Ik kwam erachter dat ik GSAP moet gaan gebruiken voor het maken van tweens om mijn parallax te maken. GSAP onder de knie krijgen gaat een moeilijke taak zijn.
-- Scroll animatie: Ik ga binnen GSAP veel dingen moeten leren om smooth mijn pagina te animeren on scroll. Dit zijn dingen als scrollTrigger, toggleActions, pinning, snapping, etc.
+- Scroll animatie: Ik ga binnen GSAP veel dingen moeten leren om smooth mijn pagina te animeren on scroll. Dit zijn dingen als scrollTrigger, toggleActions, pinning, snapping, etc. Ook moet ik een manier vinden om de decoratieve lijnen in de achtergrond te tekenen.
 - Boek animatie: Ik ben van gedachte veranderd en denk niet meer dat dit idee past bij mijn visie van de website. Ik ga iets nieuws moeten bedenken voor dit deel van de website.
 
 ### Mogelijke oplossingen
 - Parallax: Ik ga de GSAP docs doornemen en Youtube tutorials kijken om GSAP onder de knie proberen te krijgen en zo het parallax effect te maken.
-- Scroll animatie: Er is een 20 min [tutorial video](https://gsap.com/docs/v3/Plugins/ScrollTrigger/) te vinden in de GSAP docs die uitleg geeft over de verschillende opties die ik nodig kan hebben. Ik moet deze bestuderen en leren.
+- Scroll animatie: Er is een 20 min [tutorial video](https://gsap.com/docs/v3/Plugins/ScrollTrigger/) te vinden in de GSAP docs die uitleg geeft over de verschillende opties die ik nodig kan hebben. Ik moet deze bestuderen en leren. Om de lijnen te tekenen kan ik SVG paths gebruiken. Hier ben ik bekend meer door de creative coding deeltaak.
 - Boek animatie: Ik wil me meer gaan focussen op het GSAP gedeelte van de website en dit uitbreiden in plaats van een nieuw niet-gerelateerde interactie toevoegen.
 
 ## GSAP
@@ -137,9 +137,13 @@ gsap.to("#l0", {
 Scrub zorgt ervoor dat de animatie smooth met de scrollbar mee beweegt in plaats van in 1 keer als de trigger gehit wordt. Zo beweegt de parallax de kant op, en met de snelheid waar je mee scrolt. Je kunt ook bijvoorbeeld 'scrub: 1' gebruiken om de animatie een seconde te delayen van de scrollbar. Dit zorgt voor een cool effect.
 
 ## SVG Path
-[SVG Path Visualizer](https://svg-path-visualizer.netlify.app/#M200%2C100%20L1500%2C700%0AM100%2C800%20L1500%2C100)
+Om de lijnen in mijn achtergrond te tekenen vond ik dat SVG paths de perfecte optie zouden zijn. Hier had ik meerdere redenen voor; Allereerst wist ik al goed hoe ik dit moest doen doordat ik ze gebruikt heb in de creative coding deeltaak. Ten tweede zijn ze goed te animeren en tot slot zijn dit soort lijnen precies wat ik nodig heb. Perfect dus!
+
+Ik begon door mijn lijnen te tekenen in de [SVG Path Visualizer](https://svg-path-visualizer.netlify.app/#M200%2C100%20L1500%2C700%0AM100%2C800%20L1500%2C100)
 
 ![image](https://github.com/kosterm14/i-love-web-app/assets/61830362/4fa75d43-2c78-4663-8767-2b0036770b6a)
+
+Ik heb ze hierna gemaakt in code
 
 ```html
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -50 1700 2000">
@@ -150,6 +154,27 @@ Scrub zorgt ervoor dat de animatie smooth met de scrollbar mee beweegt in plaats
         fill="transparent" />
 </svg>
 ```
+
+Ik heb er een tween aan toegevoegd die de stroke-dasharray aanpast on scroll met een scrub van 1.
+
+```js
+gsap.to(".line1", {
+    scrollTrigger: {
+        trigger: ".nldessysimg",
+        toggleActions: "restart pause reverse pause",
+        start: "top 70%",
+        end: "+=800",
+        id: "line1",
+    },
+    attr: {
+        "stroke-dasharray": 1000,
+        "stroke-dashoffset": 0
+    },
+});
+```
+Dit zorgt voor het effect wat je hieronder ziet
+
+![Video zonder titel ‐ Gemaakt met Clipchamp (2)](https://github.com/kosterm14/i-love-web-app/assets/61830362/5a4cfd6c-f837-4c3c-8e2b-7ea647dfa254)
 
 ## Inspiratie - Bouwen
 ### Parallax:
