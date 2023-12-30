@@ -142,6 +142,7 @@ Scrub zorgt ervoor dat de animatie smooth met de scrollbar mee beweegt in plaats
 
 ### Scroll animatie/Layout:
 - https://gsap.com/docs/v3/Plugins/ScrollTrigger/
+- https://gsap.com/community/forums/topic/28048-pin-after-animation/
 
 ### Boek animatie:
 - https://codepen.io/lina994/pen/qBXGvby
