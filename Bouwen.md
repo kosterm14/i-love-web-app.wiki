@@ -34,6 +34,7 @@ Ik heb met behulp van GSAP, scrollTrigger en scrub uiteindelijk, zoals hieronder
 - [ToggleActions](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#toggleactions)
 - [Start/End](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#startend)
 - [Scrub](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#scrub)
+- [Timeline](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#timeline)
 
 ### Installatie
 Ik vond [hier](https://gsap.com/docs/v3/Installation/) in de GSAP docs welke stappen ik moest nemen om te installeren wat ik nodig had.
