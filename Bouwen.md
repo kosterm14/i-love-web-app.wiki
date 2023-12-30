@@ -120,7 +120,9 @@ gsap.to(".h2", {
 });
 ```
 
-Ik heb dit gedaan doormiddel van een 'start'. Start geeft in dit geval aan dat de animatie moet beginnen als de top van de h2 de center van de viewport bereikt. Pas als de h2 in het midden van de page is dus. Het einde van de animatie kun je ook zo beïnvloeden met een 'end'.
+Ik heb dit gedaan doormiddel van een 'start'. Start geeft in dit geval aan dat de animatie moet beginnen als de top van de h2 de center van de viewport bereikt. Pas als de h2 in het midden van de page is dus. 
+
+Het einde van de animatie kun je ook zo beïnvloeden met een 'end'. Door bijvoorbeeld `end: "+=800"` te gebruiken geef je aan dat de animatie na 800 pixels moet stoppen
 
 ### Scrub
 Ik heb mijn parallax hiermee gemaakt door elke layer een andere y waarde te geven en scrub toe te voegen. Hieronder is 1 van de 7 te zien voor voorbeeld purposes.
