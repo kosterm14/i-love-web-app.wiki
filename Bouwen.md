@@ -3,6 +3,7 @@
 - [GSAP](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#gsap)
 - [SVG Path](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#svg-path)
 - [Inspiratie - Bouwen](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#inspiratie---bouwen)
+- [Knelpunten - Toekomst](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#knelpunten---toekomst)
 
 ## Parallax
 Ik begon door mijn 7 layers op elkaar te positioneren met behulp van [deze](https://youtu.be/sLX82OTCZRM?si=Za9tFM7VaFBLdnxt) tutorial. Dit is gewoon gedaan doormiddel van `position: absolute` waarmee je alle img's op dezelfde plek zet.
