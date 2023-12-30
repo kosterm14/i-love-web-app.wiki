@@ -189,3 +189,11 @@ Dit zorgt voor het effect wat je hieronder ziet
 
 ### Boek animatie:
 - https://codepen.io/lina994/pen/qBXGvby
+
+## Knelpunten - Toekomst
+- Responsive: De website is niet reponsive omdat ik me erop wou focussen dat hij af kwam. Het werken met GSAP en het maken van een parallax was allemaal zo nieuw voor me dat ik daar al mijn aandacht aan gaf. Ook was de ontwerpfase erg uitgebreid en tijdrovend.
+- Performance: Hetzelfde als het punt hierboven, ik heb, naast het schrijven van 'will-change' om aan te geven wat gaat veranderen op de pagina, geen aandacht besteed aan performance en dit kan ervoor zorgen dat de website wat lag spikes krijgt.
+
+### Mogelijke oplossingen
+- Responsive: Als ik ooit nog terug kom bij deze website ga ik @media query's gebruiken om het te laten werken op apparaten van een mobiel formaat.
+- Performance: Naast prefers-reduced-motion zou ik niet uit mijn hoofd weten wat ik kan doen voor een betere performance. Ik zou dit, indien ik verder zou werken aan deze website, verder moeten onderzoeken.
