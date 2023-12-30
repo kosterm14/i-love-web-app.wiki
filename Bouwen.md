@@ -137,7 +137,19 @@ gsap.to("#l0", {
 Scrub zorgt ervoor dat de animatie smooth met de scrollbar mee beweegt in plaats van in 1 keer als de trigger gehit wordt. Zo beweegt de parallax de kant op, en met de snelheid waar je mee scrolt. Je kunt ook bijvoorbeeld 'scrub: 1' gebruiken om de animatie een seconde te delayen van de scrollbar. Dit zorgt voor een cool effect.
 
 ## SVG Path
+[SVG Path Visualizer](https://svg-path-visualizer.netlify.app/#M200%2C100%20L1500%2C700%0AM100%2C800%20L1500%2C100)
 
+![image](https://github.com/kosterm14/i-love-web-app/assets/61830362/4fa75d43-2c78-4663-8767-2b0036770b6a)
+
+```html
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -50 1700 2000">
+    <path d="M200,100 L1500,700" stroke="var(--color-red1)" stroke-width="50"
+        fill="transparent" />
+
+    <path d="M100,800 L1500,100" stroke="var(--color-red2)" stroke-width="50"
+        fill="transparent" />
+</svg>
+```
 
 ## Inspiratie - Bouwen
 ### Parallax:
