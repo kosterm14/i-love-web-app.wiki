@@ -139,6 +139,90 @@ gsap.to("#l0", {
 
 Scrub zorgt ervoor dat de animatie smooth met de scrollbar mee beweegt in plaats van in 1 keer als de trigger gehit wordt. Zo beweegt de parallax de kant op, en met de snelheid waar je mee scrolt. Je kunt ook bijvoorbeeld 'scrub: 1' gebruiken om de animatie een seconde te delayen van de scrollbar. Dit zorgt voor een cool effect.
 
+### Timeline
+Ik heb nu 7 verschillende tweens om mijn parallax te maken. Omdat deze allemaal dezelfde scrollTrigger hebben ga ik dit met een [timeline](https://gsap.com/docs/v3/GSAP/Timeline/) in 1 tween zetten. Dit is ongeveer hetzelfde als een array maken voor herhalende elementen.
+
+Dit is wat ik eerst had. Zoals je ziet is het bijna allemaal hetzelfde.
+
+```js
+gsap.to("#l0", {
+    scrollTrigger: {
+        markers: false,
+    },
+    y: -250,
+});
+
+gsap.to("#l0-2", {
+    scrollTrigger: {
+        markers: false,
+    },
+    y: -200,
+});
+
+gsap.to("#l1", {
+    scrollTrigger: {
+        markers: false,
+    },
+    y: -175,
+});
+
+gsap.to("#l2", {
+    scrollTrigger: {
+        markers: false,
+    },
+    y: -150,
+});
+
+gsap.to("#l3", {
+    scrollTrigger: {
+        markers: false,
+    },
+    y: -125,
+});
+
+gsap.to("#l4", {
+    scrollTrigger: {
+        markers: false,
+    },
+    y: -100,
+});
+
+gsap.to("#l5", {
+    scrollTrigger: {
+        markers: false,
+    },
+    y: -75,
+});
+
+gsap.to("#l6", {
+    scrollTrigger: {
+        markers: false,
+    },
+    y: -50,
+});
+```
+
+Dit is de vernieuwde tween in een tl (timeline)
+
+```js
+let tl = gsap.timeline({
+    scrollTrigger: {
+        markers: false,
+    }
+});
+
+tl.to("#l0", { y: -250 })
+  .to("#l0-2", { y: -200 })
+  .to("#l1", { y: -175 })
+  .to("#l2", { y: -150 })
+  .to("#l3", { y: -125 })
+  .to("#l4", { y: -100 })
+  .to("#l5", { y: -75 })
+  .to("#l6", { y: -50 });
+```
+
+Om een of andere reden werkt mijn timeline niet:( Ik ga het dus moeten doen met de oude code.
+
 ## SVG Path
 Om de lijnen in mijn achtergrond te tekenen vond ik dat SVG paths de perfecte optie zouden zijn. Hier had ik meerdere redenen voor; Allereerst wist ik al goed hoe ik dit moest doen doordat ik ze gebruikt heb in de creative coding deeltaak. Ten tweede zijn ze goed te animeren en tot slot zijn dit soort lijnen precies wat ik nodig heb. Perfect dus!
 
@@ -183,6 +267,7 @@ Dit zorgt voor het effect wat je hieronder ziet
 ### Parallax:
 - https://youtu.be/sLX82OTCZRM?si=Za9tFM7VaFBLdnxt
 - https://gsap.com/docs/v3/Plugins/ScrollTrigger/
+- https://gsap.com/docs/v3/GSAP/Timeline/
 
 ### Scroll animatie/Layout:
 - https://gsap.com/docs/v3/Plugins/ScrollTrigger/
