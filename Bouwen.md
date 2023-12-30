@@ -1,6 +1,7 @@
 - [Parallax](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#parallax)
 - [Knelpunten - Bouwen](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#knelpunten---bouwen)
 - [GSAP](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#gsap)
+- SVG Path
 - [Inspiratie - Bouwen](https://github.com/kosterm14/i-love-web-app/wiki/Bouwen#inspiratie---bouwen)
 
 ## Parallax
@@ -134,6 +135,9 @@ gsap.to("#l0", {
 ```
 
 Scrub zorgt ervoor dat de animatie smooth met de scrollbar mee beweegt in plaats van in 1 keer als de trigger gehit wordt. Zo beweegt de parallax de kant op, en met de snelheid waar je mee scrolt. Je kunt ook bijvoorbeeld 'scrub: 1' gebruiken om de animatie een seconde te delayen van de scrollbar. Dit zorgt voor een cool effect.
+
+## SVG Path
+
 
 ## Inspiratie - Bouwen
 ### Parallax:
