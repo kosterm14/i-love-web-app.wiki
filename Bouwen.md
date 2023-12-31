@@ -19,6 +19,8 @@ Ik heb met behulp van GSAP, scrollTrigger en scrub uiteindelijk, zoals hieronder
 
 Basically wat ik doe is ik maak een tween aan voor elke layer (7 in totaal). Elke layer beweegt van y:0 (het startpunt) naar een y waarde tussen -50 en -250. Omdat alle layers anders bewegen on scroll (door de scrollTrigger) geeft dat een parallax effect.
 
+Ik wou eigenlijk de parallax de andere kant op laten gaan (y+ ipv y-) maar dit zag er door de assets die ik gebruikt heb niet goed uit. Bij een toekomstig project moet ik andere assets zoeken.
+
 ## Knelpunten - Bouwen
 - Parallax: Ik kwam erachter dat ik GSAP moet gaan gebruiken voor het maken van tweens om mijn parallax te maken. GSAP onder de knie krijgen gaat een moeilijke taak zijn.
 - Scroll animatie: Ik ga binnen GSAP veel dingen moeten leren om smooth mijn pagina te animeren on scroll. Dit zijn dingen als scrollTrigger, toggleActions, pinning, snapping, etc. Ook moet ik een manier vinden om de decoratieve lijnen in de achtergrond te tekenen.
