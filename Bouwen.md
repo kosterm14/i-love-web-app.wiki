@@ -280,9 +280,11 @@ Dit zorgt voor het effect wat je hieronder ziet
 ## Knelpunten - Toekomst
 - Responsive: De website is niet reponsive omdat ik me erop wou focussen dat hij af kwam. Het werken met GSAP en het maken van een parallax was allemaal zo nieuw voor me dat ik daar al mijn aandacht aan gaf. Ook was de ontwerpfase erg uitgebreid en tijdrovend.
 - Performance: Hetzelfde als het punt hierboven, ik heb, naast het schrijven van 'will-change' om aan te geven wat gaat veranderen op de pagina, geen aandacht besteed aan performance en dit kan ervoor zorgen dat de website wat lag spikes krijgt.
-- GSAP: Hoewel ik GSAP nu gebruikt heb en dus een beetje snap, wil ik veel beter worden in GSAP omdat dit naar mijn gevoel belangrijk is.
+- GSAP: Hoewel ik GSAP nu gebruikt heb en dus een beetje snap, wil ik veel beter worden in GSAP omdat dit naar mijn gevoel belangrijk is. Ook wil ik meer GSAP plugins gebruiken aangezien ik nu alleen nog scrollTrigger gebruikt heb.
+- Meer content: Ik heb nu eigenlijk nog maar 1 pagina voor wat ik geleerd heb tijdens de we love web's. Ik wil meer content op de website.
 
 ### Mogelijke oplossingen
 - Responsive: Als ik ooit nog terug kom bij deze website ga ik @media query's gebruiken om het te laten werken op apparaten van een mobiel formaat.
 - Performance: Naast prefers-reduced-motion zou ik niet uit mijn hoofd weten wat ik kan doen voor een betere performance. Ik zou dit, indien ik verder zou werken aan deze website, verder moeten onderzoeken.
 - GSAP: Veel oefenen en veel onderzoek doen.
+- Meer content: Ik kan, naast de pagina met wat ik tijdens de we love webs geleerd heb, een pagina maken voor dingen die ik in de les geleerd heb. Ook kan ik een pagina maken voor dingen die ik buiten de les in mijn eigen tijd geleerd heb in dit vakgebied.
