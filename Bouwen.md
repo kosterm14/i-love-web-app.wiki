@@ -277,6 +277,7 @@ Dit zorgt voor het effect wat je hieronder ziet
 ### Scroll animatie/Layout:
 - https://gsap.com/docs/v3/Plugins/ScrollTrigger/
 - https://gsap.com/community/forums/topic/28048-pin-after-animation/
+- https://zeroheight.com/help/article/embed-codepen/
 
 ### Boek animatie:
 - https://codepen.io/lina994/pen/qBXGvby
