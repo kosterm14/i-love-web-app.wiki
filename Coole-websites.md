@@ -12,3 +12,5 @@ Tijdens mijn onderzoek om mijn eigen website te maken heb ik veel mooie websites
 - https://makepill.com/en
 - https://murmure.me/en/
 - https://codepen.io/ste-vg/pen/GRooLza
+- https://codepen.io/miocene/pen/PoRbQJM
+- https://codepen.io/miocene/pen/rNOVWor
